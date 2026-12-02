@@ -1,0 +1,25 @@
+1. Jev = It is an decision AI model not an llm model, that is used to make fast and structured decision that software can use directly.
+e.g. = If we have a user query like 'My parcel is not reached to me but it shown delivered' now we ask jev directly few question on the based on that context like which queue need to put in , prority level, user sentiment,etc. with provided options
+And they simply give us the predictions with confidence score.We directly use those to do the futher software decisions.
+
+One question arrises it can also be done by LLM by using the structured output but it is costly and time consuming.A llm take input as well as output cost and high latency.
+But on the other hand jev is only change the input cost and output cost is free and low latency.
+
+characteristics = 1. Fast
+2. Cheaper
+3. Parallel sampler = Meaning we can ask n-number of questions on context but in parallel.
+4. Provide the confidence score using RLCD
+5. Not hallucinate because it only select from your prvided options.
+6. System 1 Model
+7. Non -autoregressive
+
+Limitations = 1. System 1 model fast but not intelligent much ,not hallucinate but make wrong predictions.
+
+
+Architural component = 1. Tansformer = Decoder with non-autoregressive
+2. Keep the prefilling but repalce the lm head at inferece face.
+
+
+Use cases = 1. User Reviews classification.
+2. User query classification
+Anywhere in the software where we requried quick decision on already defined options.  
