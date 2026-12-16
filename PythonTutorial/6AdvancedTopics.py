@@ -377,4 +377,13 @@
 # print(arr1);
 # print(arr4);
 
-            
+
+# 16 Tuple Unpacking = We use tuple unpacking for assigning values to more than one variable at a time.
+# Use case = used to swap two variables wihtout require third variable.
+# e.g. :
+# var1 = 5
+# var2 = 10
+
+# var1,var2 = var2,var1
+
+# print(var1,' ',var2)
