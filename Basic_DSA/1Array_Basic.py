@@ -33,7 +33,7 @@
 # 1. Find the maximum and minimum elements:
 # Approaches:
 # 1. sort then fetch first and last element = O(nlogn)
-# 2. While iterating use two variable for max and min = O(n)
+# 2. While iterating use two variable for max and min = O(n) , using the 'import sys' internal library and using sys.maxsize and -sys.maxsize-1
 # 3. using built in min() and max() = O(nlogn)
 
 
@@ -51,8 +51,13 @@
 
 
 # 4. Rotate an array by k positions to right side:
-# 4. Rotate an array by k positions:
 # Approaches:
 # 1. Remove the last element of the array one by one and insert it at the beginning, repeating this process k times. This effectively performs a right rotation by k positions.use insert and pop methods. time complexity O(n*k) space O(1)
-# 2. 
+# 2. Reversal Algorithm = This approach rotates the array in-place using three reversals.
+# In first pass = rotate from 0 -> n-1
+# In second pass = rotate from 0 -> k-1
+# In thirs pass = rotate from k -> n-1
+# Note = Reverse using the tuple unpacking or two pointer for O(n) complexity.
+
+
 
