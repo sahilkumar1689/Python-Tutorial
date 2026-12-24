@@ -59,5 +59,8 @@
 # In thirs pass = rotate from k -> n-1
 # Note = Reverse using the tuple unpacking or two pointer for O(n) complexity.
 
-
+# 5. Find the second largest element:
+# 1. Convert it into set to remove duplicates and then handle the edge case of length less that 2.Then sort descending and give second index value.time = O(nlogn), space = O(n)
+# 2. Convert it into set to remove duplicates and then handle the edge case of length less that 2.Then using two variable one for storing first_max , second_max value.Start iterating from second index while keeping the 0th index considering as your first_max, then simply check if the number is greather than first_max is yes , simply store first_max value as second_max and update the first max value elif check if the value is greather that second value store it as second_max.time = O(n), space = O(n) 
+# 3. No need to use set simply just update the second_max check condition with checking greather that second_max + need to less that first_max , if not the it simply means a duplicate skip it.Time = O(n), space = O(1)
 
