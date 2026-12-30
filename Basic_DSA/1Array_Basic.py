@@ -68,3 +68,9 @@
 # 1. Using hashmap or dictonary in python to count the frequency and return the keys whose count is strictly more that 2.Time = O(n) , space = O(n).
 # 2. Using two sets one for seen() and one for duplicates.Time = O(n) , space = O(n)
 
+# 7. Remove duplicates from a sorted array:
+# 1. Used sorted(set()). Time = O(nlogn),space O(n)
+# 2. Simply iterate using while loop and check if next element is equal then pop but not update the point.Only update the pointer if next element is greater than and stop at last element.Time = O(n^2),space O(1)
+# 3. Using two pointer i stays at 0 and j loop starts from 1 and simply iterate and check if arr[i] == arr[j] skip if not simply make i+1 and swap the value arr[i] = arr[j].Time = O(n),space O(1)
+
+
